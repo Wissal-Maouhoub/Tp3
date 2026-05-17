@@ -1,0 +1,4 @@
+/* styles.css */
+/* Classes nécessaires pour la directive appHighlight (@HostBinding) */
+.active  { border: 2px solid #4CAF50; }
+.hovered { background: #FFF9C4; }

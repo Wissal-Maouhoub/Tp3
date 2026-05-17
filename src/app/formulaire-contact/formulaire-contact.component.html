@@ -1,0 +1,16 @@
+<!-- formulaire-contact.component.html -->
+<div>
+  <h3>Ajouter un contact</h3>
+  <input [(ngModel)]="nouveauContact.nom"   name="nom"   placeholder="Nom" />
+  <input [(ngModel)]="nouveauContact.email" name="email" placeholder="Email" />
+  <input [(ngModel)]="nouveauContact.score" name="score" type="number" placeholder="Score" />
+  <select [(ngModel)]="nouveauContact.role" name="role">
+    <option value="admin">Admin</option>
+    <option value="user">Utilisateur</option>
+    <option value="guest">Visiteur</option>
+  </select>
+  <label>
+    <input [(ngModel)]="nouveauContact.actif" name="actif" type="checkbox" /> Actif
+  </label>
+  <button (click)="ajouter()">Ajouter</button>
+</div>
